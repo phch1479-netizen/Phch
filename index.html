@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>실시간 가소제 산가 자동 측정 시스템</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            line-height: 1.7;
+            background-color: #f8f9fa;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid #0056b3;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            color: #0056b3;
+            font-size: 2.2em;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 1.1em;
+            color: #555;
+            margin-top: 10px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 1.6em;
+            color: #004085;
+            border-left: 5px solid #0056b3;
+            padding-left: 15px;
+            margin-bottom: 20px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .features li {
+            background-color: #e9f5ff;
+            border: 1px solid #b3d7ff;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            font-size: 1.05em;
+            font-weight: 500;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .features li:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0, 86, 179, 0.15);
+        }
+        
+        .product-image-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .product-image {
+            max-width: 80%;
+            height: auto;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            padding: 5px;
+            background: #fff;
+        }
+        
+        .image-caption {
+            margin-top: 10px;
+            font-style: italic;
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            border: 1px solid #dee2e6;
+            text-align: left;
+        }
+
+        th {
+            background-color: #0056b3;
+            color: #ffffff;
+            font-weight: 500;
+        }
+
+        td {
+            background-color: #f8f9fa;
+        }
+        
+        tr:nth-child(even) td {
+            background-color: #ffffff;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+            font-size: 0.9em;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>실시간 가소제 산가(Acid Value) 자동 측정 시스템</h1>
+            <p>반응기에 직접 설치하여 공정의 품질을 실시간으로 제어합니다.</p>
+        </header>
+
+        <section id="goal">
+            <h2>[목표] 개발 개요</h2>
+            <p>
+                본 시스템은 가소제 생산 반응기 내부에 직접 설치하여, 공정 중인 샘플의 산가(Acid Value)를 <strong>주기적으로 자동 측정</strong>하는 것을 목표로 합니다. 이를 통해 실시간 품질 모니터링, 공정 최적화 및 생산성 향상을 실현합니다.
+            </p>
+        </section>
+
+        <section id="features">
+            <h2>[형식 및 규칙] 핵심 특징</h2>
+            <ul class="features">
+                <li><strong>고온/고압 내구성 설계</strong><br>특수 재질(PEEK, Hastelloy 등)의 센서를 사용하여 최대 200°C의 고온 반응 환경에서도 안정적인 측정이 가능합니다.</li>
+                <li><strong>완전 자동화 측정</strong><br>사용자가 설정한 주기에 따라 샘플링, 측정, 세척 전 과정이 자동으로 수행되어 수동 분석의 번거로움을 제거합니다.</li>
+                <li><strong>반응기 직접 설치 (In-situ)</strong><br>반응기 노즐에 직접 연결하여 실시간으로 공정 내부 상태를 정확하게 반영합니다. 샘플링 지연으로 인한 오차가 없습니다.</li>
+                <li><strong>높은 신뢰성과 정확도</strong><br>정밀 전위차 적정법 원리를 기반으로 하여 실험실 분석 결과(Lab Data)와 높은 상관관계를 보장합니다.</li>
+            </ul>
+        </section>
+
+        <section id="sample-image">
+            <h2>샘플 이미지</h2>
+            <div class="product-image-container">
+                <img src="https://i.imgur.com/k9C6xY7.png" alt="가소제 자동 산가 측정기 센서 프로브" class="product-image">
+                <p class="image-caption">컨트롤 유닛과 연결된 고온 내구성 센서 프로브(Probe) 예시</p>
+            </div>
+        </section>
+
+        <section id="specifications">
+            <h2>기술 사양</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>항목</th>
+                        <th>사양</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>측정 항목</td>
+                        <td>산가 (Acid Value, mg KOH/g)</td>
+                    </tr>
+                    <tr>
+                        <td>측정 원리</td>
+                        <td>전위차 자동 적정 (Potentiometric Titration)</td>
+                    </tr>
+                    <tr>
+                        <td>측정 범위</td>
+                        <td>0.01 ~ 10.0 mg KOH/g</td>
+                    </tr>
+                    <tr>
+                        <td>측정 주기</td>
+                        <td>5 ~ 60분 (사용자 설정 가능)</td>
+                    </tr>
+                    <tr>
+                        <td>작동 온도</td>
+                        <td>최대 200°C</td>
+                    </tr>
+                    <tr>
+                        <td>작동 압력</td>
+                        <td>최대 10 bar</td>
+                    </tr>
+                    <tr>
+                        <td>접액부 재질</td>
+                        <td>SS316L, PEEK, Kalrez® 등 내화학성 재질</td>
+                    </tr>
+                    <tr>
+                        <td>설치 방식</td>
+                        <td>플랜지(Flange) 또는 스레드(Thread) 타입</td>
+                    </tr>
+                    <tr>
+                        <td>통신 방식</td>
+                        <td>4-20mA, Modbus TCP/IP, OPC UA</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="benefits">
+            <h2>기대 효과</h2>
+            <ul>
+                <li><strong>품질 안정화:</strong> 반응 종말점을 정확히 예측하여 균일한 품질의 제품 생산</li>
+                <li><strong>생산성 향상:</strong> 불필요한 대기 시간 및 재작업 감소로 생산 효율 극대화</li>
+                <li><strong>원가 절감:</strong> 과잉 반응 방지를 통한 원료 및 에너지 사용량 최적화</li>
+                <li><strong>안전성 확보:</strong> 고온, 유해 물질의 수동 샘플링 작업을 제거하여 작업자 안전 보장</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>&copy; 2024 Process Control Solutions. All Rights Reserved.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
